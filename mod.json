@@ -1,0 +1,14 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "user.icon-painter",
+	"name": "Icon Painter",
+	"version": "v1.0.0",
+	"developer": "You",
+	"description": "Paint on your icon with a pen, bucket and eraser, and save it as a new icon."
+}
